@@ -1,4 +1,4 @@
-# EX-8-THRESHOLDING
+# EX-8-RECORD-THRESHOLDING
 # Image Segmentation Using Thresholding Techniques in OpenCV
 ## NAME : KAVINAYA V
 ## REGISTER NUMBER : 212225230133
